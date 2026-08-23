@@ -11,3 +11,5 @@ Adding more data to branch_2
 
 Add data1 to branch_3 and
 Add data2 to branch_3
+
+Add data3 to branch_3
