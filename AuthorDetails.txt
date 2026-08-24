@@ -8,3 +8,5 @@ Add data to branch_1
 Add data to branch_2
 
 Adding more data to branch_2
+
+This is data for the lite-version
