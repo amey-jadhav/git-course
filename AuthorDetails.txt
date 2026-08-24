@@ -16,3 +16,5 @@ Add dataM to main branch
 Added new data from remot!
 
 This data in local may create a conflict
+
+Bug fixed. Return to prev branch and complete stashed work.
